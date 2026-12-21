@@ -51,19 +51,13 @@ Fitness-Tracker-System/
 
 ## ⚙️ Installation and Execution
 
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/YOUR-USERNAME/Fitness-Tracker-System.git
-```
-
-**2. Install required libraries**
+**1. Install required libraries**
 
 ```bash
 pip install pandas numpy matplotlib seaborn
 ```
 
-**3. Run the application**
+**2. Run the application**
 
 ```bash
 python fitness_tracker.py
